@@ -1,0 +1,1 @@
+Sample means are normally distributed. Thus sample mean equals the population mean on average.

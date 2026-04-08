@@ -1,0 +1,1 @@
+95% of samples means will tend to be within 2 SD from the population mean.
